@@ -59,6 +59,26 @@ const projects = [
     "caption": "Illustrative graphic for Trail profile.",
     "action": "Explore the tool",
     "url": "https://gdal.org/"
+  },
+  {
+    "id": "season",
+    "title": "Seasonal rainfall",
+    "year": 2026,
+    "kind": "Example project",
+    "featured": true,
+    "teaser": "Compare monthly rainfall patterns.",
+    "summary": "Group daily observations by month to compare seasonal totals.",
+    "keywords": [
+      "Rainfall",
+      "Seasons"
+    ],
+    "categories": [
+      "Visualization"
+    ],
+    "image": "assets/samples/rain.svg",
+    "caption": "Illustrative graphic for Rain calendar.",
+    "action": "Explore the tool",
+    "url": "https://observablehq.com/plot/"
   }
 ];
 
@@ -80,6 +100,26 @@ const researchRecords = [
     "takeaways": [
       "Align survey outlines in the same coordinate system.",
       "Compare positions along fixed transects."
+    ],
+    "url": "https://gdal.org/"
+  },
+  {
+    "year": 2025,
+    "type": "Abstract",
+    "venue": "Sample field methods symposium",
+    "label": "Reading a rain calendar",
+    "title": "Reading rainfall patterns from a field calendar",
+    "figure": {
+      "image": "assets/samples/rain.svg",
+      "caption": "An illustrative daily rainfall calendar."
+    },
+    "keywords": [
+      "Rainfall",
+      "Field data"
+    ],
+    "takeaways": [
+      "Group daily samples by month.",
+      "Look for clusters of wet and dry days."
     ],
     "url": "https://gdal.org/"
   }

@@ -2,6 +2,8 @@
 
 A static portfolio with a rotating globe, responsive navigation, research timeline, searchable projects, and animated featured cards. Alex Rivera and the project descriptions are fictional examples.
 
+[Try the live demo on desktop or mobile](https://madil45.github.io/globe-portfolio-template/)
+
 ## Start your site
 
 1. Select **Use this template → Create a new repository** on GitHub.
